@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MC SERVER HUB</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body>
+    <div class="glass-container">
+        <header>
+            <div class="logo"><i class="fas fa-cube"></i> SERVER HUB</div>
+            <div id="status-dot" class="dot"></div>
+        </header>
+        <main>
+            <div class="info-section">
+                <h2 id="server-name">Loading...</h2>
+                <p id="server-ip">91.98.147.128:25935</p>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="label">STATUS</span>
+                    <span id="status-text" class="value">-</span>
+                </div>
+                <div class="stat-card">
+                    <span class="label">ONLINE</span>
+                    <span id="player-count" class="value">0 / 0</span>
+                </div>
+            </div>
+
+            <div class="player-section">
+                <span class="label">ACTIVE PLAYERS</span>
+                <div id="player-list" class="player-list">待機中...</div>
+            </div>
+
+            <button id="start-btn" class="action-btn">
+                <i class="fas fa-power-off"></i> <span>LAUNCH SERVER</span>
+            </button>
+        </main>
+        <footer><p id="msg">System 26.1.1 Active</p></footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
